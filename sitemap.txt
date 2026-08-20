@@ -1,3 +1,6 @@
+https://caozhaoqi.github.io/2026/08/20/t2i-lora-ipadapters/
+https://caozhaoqi.github.io/2026/08/20/tauri-use-macos/
+https://caozhaoqi.github.io/2026/08/20/electron-use-macos/
 https://caozhaoqi.github.io/categories/index.html
 https://caozhaoqi.github.io/about/index.html
 https://caozhaoqi.github.io/tags/index.html
@@ -154,3 +157,6 @@ https://caozhaoqi.github.io/tags/rsync/
 https://caozhaoqi.github.io/tags/unbutu/
 https://caozhaoqi.github.io/tags/fpga/
 https://caozhaoqi.github.io/tags/yolov5/
+https://caozhaoqi.github.io/tags/Electron/
+https://caozhaoqi.github.io/tags/Tauri/
+https://caozhaoqi.github.io/tags/LoRA%E3%80%81IP-Adapter/
