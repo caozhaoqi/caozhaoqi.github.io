@@ -2,6 +2,15 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   
   <url>
+    <loc>https://caozhaoqi.github.io/2026/12/07/squid-forward-proxy/</loc>
+    
+    <lastmod>2026-12-07</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>https://caozhaoqi.github.io/2026/08/20/t2i-lora-ipadapters/</loc>
     
     <lastmod>2026-08-20</lastmod>
@@ -38,25 +47,16 @@
   </url>
   
   <url>
-    <loc>https://caozhaoqi.github.io/about/index.html</loc>
-    
-    <lastmod>2026-07-05</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://caozhaoqi.github.io/tags/index.html</loc>
-    
-    <lastmod>2026-07-05</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://caozhaoqi.github.io/gallerygroup/index.html</loc>
+    
+    <lastmod>2026-07-05</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://caozhaoqi.github.io/about/index.html</loc>
     
     <lastmod>2026-07-05</lastmod>
     
@@ -74,7 +74,7 @@
   </url>
   
   <url>
-    <loc>https://caozhaoqi.github.io/2025/04/09/yolov8-train-model/</loc>
+    <loc>https://caozhaoqi.github.io/tags/index.html</loc>
     
     <lastmod>2026-07-05</lastmod>
     
@@ -92,7 +92,7 @@
   </url>
   
   <url>
-    <loc>https://caozhaoqi.github.io/2025/07/22/watermark-gen-valid/</loc>
+    <loc>https://caozhaoqi.github.io/2025/04/09/yolov8-train-model/</loc>
     
     <lastmod>2026-07-05</lastmod>
     
@@ -110,7 +110,25 @@
   </url>
   
   <url>
+    <loc>https://caozhaoqi.github.io/2023/05/09/web-socket-electron/</loc>
+    
+    <lastmod>2026-07-05</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>https://caozhaoqi.github.io/2024/11/16/wechat-log-upload/</loc>
+    
+    <lastmod>2026-07-05</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://caozhaoqi.github.io/2025/07/22/watermark-gen-valid/</loc>
     
     <lastmod>2026-07-05</lastmod>
     
@@ -128,7 +146,7 @@
   </url>
   
   <url>
-    <loc>https://caozhaoqi.github.io/2023/05/09/web-socket-electron/</loc>
+    <loc>https://caozhaoqi.github.io/2023/06/20/uvicorn-publish/</loc>
     
     <lastmod>2026-07-05</lastmod>
     
@@ -146,25 +164,16 @@
   </url>
   
   <url>
-    <loc>https://caozhaoqi.github.io/2025/04/03/video-secene-detect/</loc>
-    
-    <lastmod>2026-07-05</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://caozhaoqi.github.io/2023/06/20/uvicorn-publish/</loc>
-    
-    <lastmod>2026-07-05</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://caozhaoqi.github.io/2023/05/15/uvicorn-use/</loc>
+    
+    <lastmod>2026-07-05</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://caozhaoqi.github.io/2025/04/03/video-secene-detect/</loc>
     
     <lastmod>2026-07-05</lastmod>
     
@@ -182,6 +191,15 @@
   </url>
   
   <url>
+    <loc>https://caozhaoqi.github.io/2023/02/22/unityexport-to-android-md/</loc>
+    
+    <lastmod>2026-07-05</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>https://caozhaoqi.github.io/2025/01/23/ubuntu-nas/</loc>
     
     <lastmod>2026-07-05</lastmod>
@@ -191,7 +209,34 @@
   </url>
   
   <url>
-    <loc>https://caozhaoqi.github.io/2023/02/22/unityexport-to-android-md/</loc>
+    <loc>https://caozhaoqi.github.io/2023/12/29/smb-py-operation/</loc>
+    
+    <lastmod>2026-07-05</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://caozhaoqi.github.io/2025/08/29/ss-build-doc/</loc>
+    
+    <lastmod>2026-07-05</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://caozhaoqi.github.io/2025/03/18/smb-git-svn/</loc>
+    
+    <lastmod>2026-07-05</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://caozhaoqi.github.io/2024/03/06/spider-image-system-introduction/</loc>
     
     <lastmod>2026-07-05</lastmod>
     
@@ -218,7 +263,16 @@
   </url>
   
   <url>
-    <loc>https://caozhaoqi.github.io/2025/08/29/ss-build-doc/</loc>
+    <loc>https://caozhaoqi.github.io/2023/08/29/spring-cloud-activiti/</loc>
+    
+    <lastmod>2026-07-05</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://caozhaoqi.github.io/2025/01/01/split-voice/</loc>
     
     <lastmod>2026-07-05</lastmod>
     
@@ -236,16 +290,7 @@
   </url>
   
   <url>
-    <loc>https://caozhaoqi.github.io/2025/03/18/smb-git-svn/</loc>
-    
-    <lastmod>2026-07-05</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://caozhaoqi.github.io/2025/01/01/split-voice/</loc>
+    <loc>https://caozhaoqi.github.io/2023/05/31/swagger-micro-service/</loc>
     
     <lastmod>2026-07-05</lastmod>
     
@@ -272,51 +317,6 @@
   </url>
   
   <url>
-    <loc>https://caozhaoqi.github.io/2024/03/06/spider-image-system-introduction/</loc>
-    
-    <lastmod>2026-07-05</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://caozhaoqi.github.io/2023/12/29/smb-py-operation/</loc>
-    
-    <lastmod>2026-07-05</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://caozhaoqi.github.io/2023/08/29/spring-cloud-activiti/</loc>
-    
-    <lastmod>2026-07-05</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://caozhaoqi.github.io/2023/05/31/swagger-micro-service/</loc>
-    
-    <lastmod>2026-07-05</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://caozhaoqi.github.io/2025/03/10/smb-elk-log/</loc>
-    
-    <lastmod>2026-07-05</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://caozhaoqi.github.io/2023/05/01/sh/</loc>
     
     <lastmod>2026-07-05</lastmod>
@@ -326,7 +326,7 @@
   </url>
   
   <url>
-    <loc>https://caozhaoqi.github.io/2025/05/15/scene-detect-method/</loc>
+    <loc>https://caozhaoqi.github.io/2025/03/10/smb-elk-log/</loc>
     
     <lastmod>2026-07-05</lastmod>
     
@@ -353,7 +353,7 @@
   </url>
   
   <url>
-    <loc>https://caozhaoqi.github.io/2025/05/30/scene-detect-benchmark/</loc>
+    <loc>https://caozhaoqi.github.io/2025/05/15/scene-detect-method/</loc>
     
     <lastmod>2026-07-05</lastmod>
     
@@ -363,6 +363,33 @@
   
   <url>
     <loc>https://caozhaoqi.github.io/2025/03/11/rsync-nas-backup/</loc>
+    
+    <lastmod>2026-07-05</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://caozhaoqi.github.io/2025/05/30/scene-detect-benchmark/</loc>
+    
+    <lastmod>2026-07-05</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://caozhaoqi.github.io/2025/02/08/python-publish/</loc>
+    
+    <lastmod>2026-07-05</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://caozhaoqi.github.io/2024/01/25/python-selenium-spider/</loc>
     
     <lastmod>2026-07-05</lastmod>
     
@@ -389,25 +416,7 @@
   </url>
   
   <url>
-    <loc>https://caozhaoqi.github.io/2025/02/08/python-publish/</loc>
-    
-    <lastmod>2026-07-05</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://caozhaoqi.github.io/2024/06/25/requirements-analysis/</loc>
-    
-    <lastmod>2026-07-05</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://caozhaoqi.github.io/2024/01/25/python-selenium-spider/</loc>
     
     <lastmod>2026-07-05</lastmod>
     
@@ -425,7 +434,7 @@
   </url>
   
   <url>
-    <loc>https://caozhaoqi.github.io/2024/03/22/python-proxy-server/</loc>
+    <loc>https://caozhaoqi.github.io/2023/11/06/python-ini-file-config/</loc>
     
     <lastmod>2026-07-05</lastmod>
     
@@ -434,7 +443,7 @@
   </url>
   
   <url>
-    <loc>https://caozhaoqi.github.io/2023/11/06/python-ini-file-config/</loc>
+    <loc>https://caozhaoqi.github.io/2024/03/22/python-proxy-server/</loc>
     
     <lastmod>2026-07-05</lastmod>
     
@@ -452,15 +461,6 @@
   </url>
   
   <url>
-    <loc>https://caozhaoqi.github.io/2024/08/21/pyqt5-singal-thread/</loc>
-    
-    <lastmod>2026-07-05</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://caozhaoqi.github.io/2024/08/21/pytesseract-ocr-demo/</loc>
     
     <lastmod>2026-07-05</lastmod>
@@ -470,7 +470,7 @@
   </url>
   
   <url>
-    <loc>https://caozhaoqi.github.io/2025/09/17/pypi-mirror-self/</loc>
+    <loc>https://caozhaoqi.github.io/2024/08/21/pyqt5-singal-thread/</loc>
     
     <lastmod>2026-07-05</lastmod>
     
@@ -497,6 +497,15 @@
   </url>
   
   <url>
+    <loc>https://caozhaoqi.github.io/2025/09/17/pypi-mirror-self/</loc>
+    
+    <lastmod>2026-07-05</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>https://caozhaoqi.github.io/2024/08/19/py-screenshot-demo/</loc>
     
     <lastmod>2026-07-05</lastmod>
@@ -506,7 +515,7 @@
   </url>
   
   <url>
-    <loc>https://caozhaoqi.github.io/2025/02/28/py-gen-excel/</loc>
+    <loc>https://caozhaoqi.github.io/2024/03/25/opencv-image-video/</loc>
     
     <lastmod>2026-07-05</lastmod>
     
@@ -515,7 +524,7 @@
   </url>
   
   <url>
-    <loc>https://caozhaoqi.github.io/2024/03/25/opencv-image-video/</loc>
+    <loc>https://caozhaoqi.github.io/2025/02/28/py-gen-excel/</loc>
     
     <lastmod>2026-07-05</lastmod>
     
@@ -551,6 +560,15 @@
   </url>
   
   <url>
+    <loc>https://caozhaoqi.github.io/2025/02/25/ntfs-macos-mounty/</loc>
+    
+    <lastmod>2026-07-05</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>https://caozhaoqi.github.io/2025/04/07/nuclio-build-use/</loc>
     
     <lastmod>2026-07-05</lastmod>
@@ -560,7 +578,16 @@
   </url>
   
   <url>
-    <loc>https://caozhaoqi.github.io/2025/02/25/ntfs-macos-mounty/</loc>
+    <loc>https://caozhaoqi.github.io/2024/12/25/ml-backend-ls/</loc>
+    
+    <lastmod>2026-07-05</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://caozhaoqi.github.io/2025/07/16/minio-nas-build/</loc>
     
     <lastmod>2026-07-05</lastmod>
     
@@ -587,16 +614,7 @@
   </url>
   
   <url>
-    <loc>https://caozhaoqi.github.io/2025/07/16/minio-nas-build/</loc>
-    
-    <lastmod>2026-07-05</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://caozhaoqi.github.io/2024/12/25/ml-backend-ls/</loc>
+    <loc>https://caozhaoqi.github.io/2024/11/21/npl_scapy/</loc>
     
     <lastmod>2026-07-05</lastmod>
     
@@ -614,25 +632,7 @@
   </url>
   
   <url>
-    <loc>https://caozhaoqi.github.io/2024/11/21/npl_scapy/</loc>
-    
-    <lastmod>2026-07-05</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://caozhaoqi.github.io/2024/06/05/nsfw-model-use/</loc>
-    
-    <lastmod>2026-07-05</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://caozhaoqi.github.io/2025/03/26/mail-server-Postfix/</loc>
     
     <lastmod>2026-07-05</lastmod>
     
@@ -650,7 +650,7 @@
   </url>
   
   <url>
-    <loc>https://caozhaoqi.github.io/2023/12/29/micro-service-py/</loc>
+    <loc>https://caozhaoqi.github.io/2025/03/26/mail-server-Postfix/</loc>
     
     <lastmod>2026-07-05</lastmod>
     
@@ -668,7 +668,7 @@
   </url>
   
   <url>
-    <loc>https://caozhaoqi.github.io/2026/03/27/k8s-delopy-doc/</loc>
+    <loc>https://caozhaoqi.github.io/2023/12/29/micro-service-py/</loc>
     
     <lastmod>2026-07-05</lastmod>
     
@@ -677,7 +677,16 @@
   </url>
   
   <url>
-    <loc>https://caozhaoqi.github.io/2026/01/09/lldb-macos-anal/</loc>
+    <loc>https://caozhaoqi.github.io/2023/02/24/kill-process-app/</loc>
+    
+    <lastmod>2026-07-05</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://caozhaoqi.github.io/2026/03/27/k8s-delopy-doc/</loc>
     
     <lastmod>2026-07-05</lastmod>
     
@@ -695,7 +704,7 @@
   </url>
   
   <url>
-    <loc>https://caozhaoqi.github.io/2024/12/17/label-studio-whisper/</loc>
+    <loc>https://caozhaoqi.github.io/2026/01/09/lldb-macos-anal/</loc>
     
     <lastmod>2026-07-05</lastmod>
     
@@ -704,7 +713,7 @@
   </url>
   
   <url>
-    <loc>https://caozhaoqi.github.io/2023/02/24/kill-process-app/</loc>
+    <loc>https://caozhaoqi.github.io/2024/12/17/label-studio-whisper/</loc>
     
     <lastmod>2026-07-05</lastmod>
     
@@ -749,7 +758,7 @@
   </url>
   
   <url>
-    <loc>https://caozhaoqi.github.io/2026/05/14/github-action-cicd/</loc>
+    <loc>https://caozhaoqi.github.io/2023/05/31/gateway-auth-control/</loc>
     
     <lastmod>2026-07-05</lastmod>
     
@@ -776,52 +785,7 @@
   </url>
   
   <url>
-    <loc>https://caozhaoqi.github.io/2023/05/31/gateway-auth-control/</loc>
-    
-    <lastmod>2026-07-05</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://caozhaoqi.github.io/2025/12/11/docker-compose-k8s/</loc>
-    
-    <lastmod>2026-07-05</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://caozhaoqi.github.io/2025/07/02/ffmpeg-detect-scene/</loc>
-    
-    <lastmod>2026-07-05</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://caozhaoqi.github.io/2025/04/07/ffmpeg-problem-video/</loc>
-    
-    <lastmod>2026-07-05</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://caozhaoqi.github.io/2025/01/23/ed2k-bit/</loc>
-    
-    <lastmod>2026-07-05</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://caozhaoqi.github.io/2025/01/10/easyocr-gpuocr/</loc>
+    <loc>https://caozhaoqi.github.io/2026/05/14/github-action-cicd/</loc>
     
     <lastmod>2026-07-05</lastmod>
     
@@ -848,7 +812,16 @@
   </url>
   
   <url>
-    <loc>https://caozhaoqi.github.io/2024/11/21/excel_parser_pandas/</loc>
+    <loc>https://caozhaoqi.github.io/2025/01/10/easyocr-gpuocr/</loc>
+    
+    <lastmod>2026-07-05</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://caozhaoqi.github.io/2025/12/11/docker-compose-k8s/</loc>
     
     <lastmod>2026-07-05</lastmod>
     
@@ -866,7 +839,34 @@
   </url>
   
   <url>
-    <loc>https://caozhaoqi.github.io/2025/12/11/decorator-py-use/</loc>
+    <loc>https://caozhaoqi.github.io/2025/01/23/ed2k-bit/</loc>
+    
+    <lastmod>2026-07-05</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://caozhaoqi.github.io/2025/07/02/ffmpeg-detect-scene/</loc>
+    
+    <lastmod>2026-07-05</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://caozhaoqi.github.io/2025/04/07/ffmpeg-problem-video/</loc>
+    
+    <lastmod>2026-07-05</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://caozhaoqi.github.io/2024/11/21/excel_parser_pandas/</loc>
     
     <lastmod>2026-07-05</lastmod>
     
@@ -893,7 +893,7 @@
   </url>
   
   <url>
-    <loc>https://caozhaoqi.github.io/2025/12/11/cnn-transformer-model/</loc>
+    <loc>https://caozhaoqi.github.io/2025/12/11/decorator-py-use/</loc>
     
     <lastmod>2026-07-05</lastmod>
     
@@ -903,6 +903,15 @@
   
   <url>
     <loc>https://caozhaoqi.github.io/2024/12/15/centos-docker-install/</loc>
+    
+    <lastmod>2026-07-05</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://caozhaoqi.github.io/2025/12/11/cnn-transformer-model/</loc>
     
     <lastmod>2026-07-05</lastmod>
     
@@ -929,7 +938,7 @@
   </url>
   
   <url>
-    <loc>https://caozhaoqi.github.io/2024/11/21/appium_adb_app/</loc>
+    <loc>https://caozhaoqi.github.io/2023/03/02/androidopenapp-md/</loc>
     
     <lastmod>2026-07-05</lastmod>
     
@@ -947,7 +956,7 @@
   </url>
   
   <url>
-    <loc>https://caozhaoqi.github.io/2023/03/02/androidopenapp-md/</loc>
+    <loc>https://caozhaoqi.github.io/2024/11/21/appium_adb_app/</loc>
     
     <lastmod>2026-07-05</lastmod>
     
@@ -974,7 +983,7 @@
   </url>
   
   <url>
-    <loc>https://caozhaoqi.github.io/2025/11/28/agent-rag-jd/</loc>
+    <loc>https://caozhaoqi.github.io/2025/11/26/agent-research-llm/</loc>
     
     <lastmod>2026-07-05</lastmod>
     
@@ -983,7 +992,7 @@
   </url>
   
   <url>
-    <loc>https://caozhaoqi.github.io/2025/11/26/agent-research-llm/</loc>
+    <loc>https://caozhaoqi.github.io/2025/11/28/agent-rag-jd/</loc>
     
     <lastmod>2026-07-05</lastmod>
     
@@ -1001,7 +1010,7 @@
   </url>
   
   <url>
-    <loc>https://caozhaoqi.github.io/2025/12/01/agent-advance-high/</loc>
+    <loc>https://caozhaoqi.github.io/2023/02/22/UnityRotation/</loc>
     
     <lastmod>2026-07-05</lastmod>
     
@@ -1019,7 +1028,7 @@
   </url>
   
   <url>
-    <loc>https://caozhaoqi.github.io/2023/02/22/UnityRotation/</loc>
+    <loc>https://caozhaoqi.github.io/2025/12/01/agent-advance-high/</loc>
     
     <lastmod>2026-07-05</lastmod>
     
@@ -1084,7 +1093,7 @@
 
   <url>
     <loc>https://caozhaoqi.github.io/</loc>
-    <lastmod>2026-08-20</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
@@ -1092,287 +1101,287 @@
   
   <url>
     <loc>https://caozhaoqi.github.io/tags/doc/</loc>
-    <lastmod>2026-08-20</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://caozhaoqi.github.io/tags/android/</loc>
-    <lastmod>2026-08-20</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
     <loc>https://caozhaoqi.github.io/tags/LCD/</loc>
-    <lastmod>2026-08-20</lastmod>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://caozhaoqi.github.io/tags/android/</loc>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
     <loc>https://caozhaoqi.github.io/tags/unity/</loc>
-    <lastmod>2026-08-20</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
     <loc>https://caozhaoqi.github.io/tags/python/</loc>
-    <lastmod>2026-08-20</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
     <loc>https://caozhaoqi.github.io/tags/java/</loc>
-    <lastmod>2026-08-20</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
     <loc>https://caozhaoqi.github.io/tags/esp32/</loc>
-    <lastmod>2026-08-20</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://caozhaoqi.github.io/tags/%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0/</loc>
-    <lastmod>2026-08-20</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
     <loc>https://caozhaoqi.github.io/tags/Appium/</loc>
-    <lastmod>2026-08-20</lastmod>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://caozhaoqi.github.io/tags/%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0/</loc>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
     <loc>https://caozhaoqi.github.io/tags/cpp/</loc>
-    <lastmod>2026-08-20</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
     <loc>https://caozhaoqi.github.io/tags/qt/</loc>
-    <lastmod>2026-08-20</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://caozhaoqi.github.io/tags/docker/</loc>
-    <lastmod>2026-08-20</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://caozhaoqi.github.io/tags/electron/</loc>
-    <lastmod>2026-08-20</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
     <loc>https://caozhaoqi.github.io/tags/clion/</loc>
-    <lastmod>2026-08-20</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
-    <loc>https://caozhaoqi.github.io/tags/Excel/</loc>
-    <lastmod>2026-08-20</lastmod>
+    <loc>https://caozhaoqi.github.io/tags/docker/</loc>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
-    <loc>https://caozhaoqi.github.io/tags/zuul/</loc>
-    <lastmod>2026-08-20</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://caozhaoqi.github.io/tags/git/</loc>
-    <lastmod>2026-08-20</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://caozhaoqi.github.io/tags/nodejs/</loc>
-    <lastmod>2026-08-20</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://caozhaoqi.github.io/tags/npm/</loc>
-    <lastmod>2026-08-20</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://caozhaoqi.github.io/tags/GitHub-Actions/</loc>
-    <lastmod>2026-08-20</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://caozhaoqi.github.io/tags/CI-CD/</loc>
-    <lastmod>2026-08-20</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://caozhaoqi.github.io/tags/DevOps/</loc>
-    <lastmod>2026-08-20</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://caozhaoqi.github.io/tags/%E8%87%AA%E5%8A%A8%E5%8C%96%E9%83%A8%E7%BD%B2/</loc>
-    <lastmod>2026-08-20</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://caozhaoqi.github.io/tags/blog/</loc>
-    <lastmod>2026-08-20</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://caozhaoqi.github.io/tags/nginx/</loc>
-    <lastmod>2026-08-20</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://caozhaoqi.github.io/tags/model/</loc>
-    <lastmod>2026-08-20</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://caozhaoqi.github.io/tags/k8s/</loc>
-    <lastmod>2026-08-20</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://caozhaoqi.github.io/tags/%E9%80%86%E5%90%91/</loc>
-    <lastmod>2026-08-20</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://caozhaoqi.github.io/tags/ubuntu/</loc>
-    <lastmod>2026-08-20</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://caozhaoqi.github.io/tags/nlp/</loc>
-    <lastmod>2026-08-20</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://caozhaoqi.github.io/tags/macOS/</loc>
-    <lastmod>2026-08-20</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://caozhaoqi.github.io/tags/opencv/</loc>
-    <lastmod>2026-08-20</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://caozhaoqi.github.io/tags/harmonyos/</loc>
-    <lastmod>2026-08-20</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://caozhaoqi.github.io/tags/tesseract/</loc>
-    <lastmod>2026-08-20</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://caozhaoqi.github.io/tags/rsync/</loc>
-    <lastmod>2026-08-20</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://caozhaoqi.github.io/tags/unbutu/</loc>
-    <lastmod>2026-08-20</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://caozhaoqi.github.io/tags/fpga/</loc>
-    <lastmod>2026-08-20</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://caozhaoqi.github.io/tags/yolov5/</loc>
-    <lastmod>2026-08-20</lastmod>
+    <loc>https://caozhaoqi.github.io/tags/electron/</loc>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
     <loc>https://caozhaoqi.github.io/tags/Electron/</loc>
-    <lastmod>2026-08-20</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
-    <loc>https://caozhaoqi.github.io/tags/Tauri/</loc>
-    <lastmod>2026-08-20</lastmod>
+    <loc>https://caozhaoqi.github.io/tags/Excel/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://caozhaoqi.github.io/tags/zuul/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://caozhaoqi.github.io/tags/git/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://caozhaoqi.github.io/tags/nodejs/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://caozhaoqi.github.io/tags/npm/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://caozhaoqi.github.io/tags/blog/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://caozhaoqi.github.io/tags/GitHub-Actions/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://caozhaoqi.github.io/tags/CI-CD/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://caozhaoqi.github.io/tags/DevOps/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://caozhaoqi.github.io/tags/%E8%87%AA%E5%8A%A8%E5%8C%96%E9%83%A8%E7%BD%B2/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://caozhaoqi.github.io/tags/nginx/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://caozhaoqi.github.io/tags/model/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://caozhaoqi.github.io/tags/k8s/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://caozhaoqi.github.io/tags/%E9%80%86%E5%90%91/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://caozhaoqi.github.io/tags/ubuntu/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://caozhaoqi.github.io/tags/nlp/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://caozhaoqi.github.io/tags/harmonyos/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://caozhaoqi.github.io/tags/macOS/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://caozhaoqi.github.io/tags/opencv/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://caozhaoqi.github.io/tags/tesseract/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://caozhaoqi.github.io/tags/rsync/</loc>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
     <loc>https://caozhaoqi.github.io/tags/LoRA%E3%80%81IP-Adapter/</loc>
-    <lastmod>2026-08-20</lastmod>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://caozhaoqi.github.io/tags/Tauri/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://caozhaoqi.github.io/tags/unbutu/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://caozhaoqi.github.io/tags/yolov5/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://caozhaoqi.github.io/tags/fpga/</loc>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
